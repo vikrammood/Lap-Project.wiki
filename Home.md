@@ -1,5 +1,6 @@
 Welcome to the Lap-Project wiki!
-Release 1:
+
+**Release 1:**
 We have completed the below mentioned mile stones in the given project till now:
 1) online student registration form
 2) online admit card generation
