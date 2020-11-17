@@ -31,6 +31,7 @@ All these files are supposed to be saved inside /opt/lampp/htdocs for them to ru
 * Principal controls
 
 **Admin controls:**
+(first create a table named admindetails  in mysql and a folder "uploads" in htdocs) 
 1. All the files related to admin are present in the folder admin on the github page
 2. register_a.php is for registration of admin
 3. login_a.php is the login page for admin
@@ -38,6 +39,7 @@ All these files are supposed to be saved inside /opt/lampp/htdocs for them to ru
 
 **Prinicipal controls:**
 
+(create a table named pdetails in mysql)
 1. All the files related to principal are present in the folder princy on the github page
 2. register_p.php is for registartion of principal
 3. login_p.php is the login page for principal
