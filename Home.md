@@ -25,3 +25,19 @@ All these files are supposed to be saved inside /opt/lampp/htdocs for them to ru
 
 **sample.php**
 *  This code is for displaying admit card.
+**Release 2**:
+* Admin controls
+* Principal controls
+**Admin controls:**
+1. All the files related to admin are present in the folder admin on the github page
+2. register_a.php is for registration of admin
+3. login_a.php is the login page for admin
+4. admin can upload question papers , so code related to that is present in sample_a.php
+**Prinicipal controls:**
+1. All the files related to principal are present in the folder princy on the github page
+2. register_p.php is for registartion of principal
+3. login_p.php is the login page for principal
+4. principal can only download question papers uploaded by admin , so code related to that in the sample_p.php
+
+**front-page.php :**
+This is the front_page for the whole project . It redirects to the registration pages of students,admin and principal.
