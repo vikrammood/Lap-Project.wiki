@@ -48,4 +48,4 @@ All these files are supposed to be saved inside /opt/lampp/htdocs for them to ru
 
 **front-page.php :**
 
-This is the front_page for the whole project . It redirects to the registration pages of students,admin and principal.
+* This is the front_page for the whole project . It redirects to the registration pages of students,admin and principal.
